@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bombillo — Encender / Apagar</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Bombillo</h1>
+      <p class="lead">Controla una bombilla usando HTML, CSS y JavaScript.</p>
+    </header>
+
+    <main class="container">
+      <!-- Representación visual de la bombilla -->
+      <div class="bulb-wrapper" aria-hidden="false">
+        <!-- Nubes decorativas cerca de la luna -->
+        <div class="cloud cloud--left" aria-hidden="true"></div>
+        <div class="cloud cloud--right" aria-hidden="true"></div>
+        <div id="bulb" class="bulb" role="img" aria-live="polite" aria-atomic="true" aria-label="Bombilla apagada"></div>
+      </div>
+
+      <!-- Controles -->
+      <div class="controls" role="group" aria-label="Controles de la bombilla">
+        <button id="onBtn" class="btn btn-primary" aria-pressed="false">Encender</button>
+        <button id="offBtn" class="btn btn-secondary" aria-pressed="true">Apagar</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <small>Proyecto didáctico — HTML • CSS • JS</small>
+    </footer>
+
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
